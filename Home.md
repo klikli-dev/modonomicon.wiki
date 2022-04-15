@@ -1,0 +1,1 @@
+Please visit https://klikli-dev.github.io/modonomicon/ to access the Modonomicon documentation.
